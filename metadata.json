@@ -1,0 +1,6 @@
+{
+  "name": "PAB Remedies",
+  "description": "Premium 24x7 medical store and chemist shop in Patna, offering online prescription uploads, genuine medicines, healthcare categories, and fast home delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
